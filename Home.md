@@ -10,7 +10,7 @@ Se vio la necesidad de mejorar/extender los servicios mencionados a las mascotas
 Proveer una aplicacion que incluya el servicio de transporte de mascotas, ya sea solas u acompañadas, asi como tambien la opcion de compra de productos para las mismas.
 Las tiendas, petshops o veterinarias podran usar la aplicacion para la venta de sus productos.
 
-##Tecnologias
+## Tecnologias
 -
 
 ### Frontend
