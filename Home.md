@@ -11,12 +11,29 @@ Proveer una aplicacion que incluya el servicio de transporte de mascotas, ya sea
 Las tiendas, petshops o veterinarias podran usar la aplicacion para la venta de sus productos.
 
 ## Tecnologias
--
-
-### Frontend
-Link: <a href='https://github.com/Jenami/petlify-front'>Frontend repo</a>
+### FrontEnd
+- Node
+- Typescript
+- React 
+- Redux (Thunk)
+- MaterialUI
+- Moment
 
 ### Backend
+- Node
+- Typescript
+- MySql
+- Sequelize
+- Restify
+- JSWToken
+- Moment
+
+
+
+### Frontend Repo
+Link: <a href='https://github.com/Jenami/petlify-front'>Frontend repo</a>
+
+### Backend Repo
 Link: <a href='https://github.com/Jenami/petlify-back'>Backend repo</a>
 
 ## Dashboard
