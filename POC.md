@@ -1,6 +1,3 @@
-# Casos de uso
+## Diagrama de flujo - Login
 
-
-
-## Caso de uso 1
-- Caso
+![Diagrama de flujo login](https://github.com/Jenami/tip-grupo6-2021s2/blob/main/POC/diagramaDeFlujoPOC.png)
